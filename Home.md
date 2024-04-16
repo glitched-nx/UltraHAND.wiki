@@ -6,16 +6,16 @@ Ultrahand Overlay ist dein Werkzeug für erweitertes Datei- und Verzeichnismanag
 
 Erkunde den Reichtum an Informationen, die in diesem Wiki verfügbar sind:
 
-- **Befehlsreferenz:** Eine umfassende Liste der von Ultrahand Overlay unterstützten Befehle, jeweils mit klaren Anweisungen zur effektiven Nutzung.
+- **Befehls-Referenz:** Eine umfassende Liste der von Ultrahand Overlay unterstützten Befehle, jeweils mit klaren Anweisungen zur effektiven Nutzung.
 
-- **Paketreferenz:** Erfahre, wie man Pakete konfiguriert, Einstellungen anpasst und die leistungsstarken Funktionen von Ultrahand Overlay optimal nutzt.
+- **Paket-Referenz:** Erfahre, wie man Pakete konfiguriert, Einstellungen anpasst und die leistungsstarken Funktionen von Ultrahand Overlay optimal nutzt.
 ## Erste Schritte
 
 Wenn du neu bei Ultrahand Overlay bist, hier ist, wie du anfangen kannst:
 
-1. Für Hilfe beim Verständnis der verfügbaren Befehle und wie man sie verwendet, siehe [Befehlsreferenz](https://github.com/ppkantorski/Ultrahand-Overlay/wiki/Command-Reference).
+1. Für Hilfe beim Verständnis der verfügbaren Befehle und wie man sie verwendet, siehe [Befehlsreferenz](https://github.com/ppkantorski/Ultrahand-Overlay/wiki/Befehls-Referenz).
 
-2. Für Hilfe beim Formatieren eigener benutzerdefinierter Ultrahand-Pakete siehe [Paketkonfigurationen](https://github.com/ppkantorski/Ultrahand-Overlay/wiki/Package-Reference).
+2. Für Hilfe beim Formatieren eigener benutzerdefinierter Ultrahand-Pakete siehe [Paketkonfigurationen](https://github.com/ppkantorski/Ultrahand-Overlay/wiki/Paket-Referenz).
 
 3. Für komplexere Ultrahand-Paketbeispiele und Implementierungen siehe [Beispiele](https://github.com/ppkantorski/Ultrahand-Overlay/tree/main/examples).
 
