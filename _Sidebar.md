@@ -1,0 +1,1 @@
+Hinweis: Die Fortschritte sind schneller als meine Fähigkeit, klare Dokumentation zu erstellen. Sobald sich die Dinge beruhigen, werde ich etwas mehr an diesem Wiki arbeiten. Mit den Verbesserungen, die in v1.3.6+ hinzugefügt wurden, können viele neue Pakete erstellt werden.
