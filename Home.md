@@ -13,11 +13,11 @@ Erkunde den Reichtum an Informationen, die in diesem Wiki verfügbar sind:
 
 Wenn du neu bei Ultrahand Overlay bist, hier ist, wie du anfangen kannst:
 
-1. Für Hilfe beim Verständnis der verfügbaren Befehle und wie man sie verwendet, siehe [Befehlsreferenz](https://github.com/ppkantorski/Ultrahand-Overlay/wiki/Befehls-Referenz).
+1. Für Hilfe beim Verständnis der verfügbaren Befehle und wie man sie verwendet, siehe [Befehlsreferenz](https://github.com/glitched-nx/Ultrahand-Overlay/wiki/Befehls-Referenz).
 
-2. Für Hilfe beim Formatieren eigener benutzerdefinierter Ultrahand-Pakete siehe [Paket-Konfigurationen](https://github.com/ppkantorski/Ultrahand-Overlay/wiki/Paket-Referenz).
+2. Für Hilfe beim Formatieren eigener benutzerdefinierter Ultrahand-Pakete siehe [Paket-Konfigurationen](https://github.com/glitched-nx/Ultrahand-Overlay/wiki/Paket-Referenz).
 
-3. Für komplexere Ultrahand-Paketbeispiele und Implementierungen siehe [Beispiele](https://github.com/ppkantorski/Ultrahand-Overlay/tree/main/examples).
+3. Für komplexere Ultrahand-Paketbeispiele und Implementierungen siehe [Beispiele](https://github.com/glitched-nx/Ultrahand-Overlay/tree/main/examples).
 
 ## Beiträge
 
