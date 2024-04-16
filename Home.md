@@ -6,18 +6,22 @@ Ultrahand Overlay ist dein Werkzeug für erweitertes Datei- und Verzeichnismanag
 
 Erkunde den Reichtum an Informationen, die in diesem Wiki verfügbar sind:
 
-- **Befehls‐Konfiguration:** Eine umfassende Liste der von Ultrahand Overlay unterstützten Befehle, jeweils mit klaren Anweisungen zur effektiven Nutzung.
+- **Befehls‐Konfiguration:** Eine umfassende Liste von Befehlen, die von Ultrahand Overlay unterstützt werden, jeweils mit klaren Anweisungen und wie man sie effektiv einsetzt.
 
 - **Paket-Konfiguration:** Erfahre, wie man Pakete konfiguriert, Einstellungen anpasst und die leistungsstarken Funktionen von Ultrahand Overlay optimal nutzt.
+
+
 ## Erste Schritte
 
-Wenn du neu bei Ultrahand Overlay bist, hier ist, wie du anfangen kannst:
+Wenn du Ultrahand Overlay zum ersten Mal verwendest, erfährst du hier, wie du loslegst:
 
-1. Für Hilfe beim Verständnis der verfügbaren Befehle und wie man sie verwendet, siehe [Befehle‐Konfigurieren](https://github.com/glitched-nx/Ultrahand-Overlay/wiki/Befehle‐Konfigurieren).
+1. Für Hilfe beim Verständnis der verfügbaren Befehle und wie man sie verwendet, siehe [Befehl‐Konfiguration](https://github.com/glitched-nx/Ultrahand-Overlay/wiki/Befehl‐Konfiguration).
 
-2. Für Hilfe beim Formatieren eigener benutzerdefinierter Ultrahand-Pakete siehe [Paket-Konfigurationen](https://github.com/glitched-nx/Ultrahand-Overlay/wiki/Paket-Referenz).
+2. Für Hilfe beim Formatieren eigener benutzerdefinierter Ultrahand-Pakete siehe [Paket-Konfiguration](https://github.com/glitched-nx/Ultrahand-Overlay/wiki/Paket-Konfiguration).
 
 3. Für komplexere Ultrahand-Paketbeispiele und Implementierungen siehe [Beispiele](https://github.com/glitched-nx/Ultrahand-Overlay/tree/main/examples).
+
+
 
 ## Beiträge
 
