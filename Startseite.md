@@ -1,4 +1,4 @@
-## Deutsche Übersetzung des Original [Ultrahand Overlay Wiki](https://github.com/ppkantorski/Ultrahand-Overlay.wiki.git)
+## Deutsche Übersetzung des Original [Ultrahand Overlay Wiki](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)
 
 Das Ultrahand Overlay ist Dein Werkzeug für eine verbesserte Verwaltung von Dateien und Verzeichnissen auf Deiner SD-Karte. Es wurde entwickelt, um Dir mehr Kontrolle über Deine Konfigurationen und Daten zu geben. Dieses Wiki soll Dir helfen, den Einstieg zu finden und das Beste aus dem Ultrahand Overlay herauszuholen.
 
