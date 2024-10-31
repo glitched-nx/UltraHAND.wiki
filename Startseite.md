@@ -6,7 +6,7 @@ Das Ultrahand Overlay ist Dein Werkzeug für eine verbesserte Verwaltung von Dat
 
 Entdecke die Fülle an Informationen, die in diesem Wiki verfügbar sind:
 
-- **[Befehl-Referenz](https://github.com/glitched-nx/Ultrahand/wiki/Befehl-Referenz):** Eine umfassende Liste der von Ultrahand Overlay unterstützten Befehle, jeweils mit klaren Anweisungen zur effektiven Nutzung.
+- **[Befehl-Referenz](https://github.com/glitched-nx/UltraHAND/wiki/Befehl%E2%80%90Referenz):** Eine umfassende Liste der von Ultrahand Overlay unterstützten Befehle, jeweils mit klaren Anweisungen zur effektiven Nutzung.
 
 - **[Paket-Referenz](https://github.com/glitched-nx/UltraHAND/wiki/Paket%E2%80%90Reverenz):** Erfahre, wie Du Pakete konfigurierst, Einstellungen anpasst und die leistungsstarken Funktionen des Ultrahand Overlays optimal nutzt.
 
